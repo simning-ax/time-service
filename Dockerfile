@@ -24,7 +24,7 @@ RUN composer dump-autoload \
 #
 # Runtime stage
 #
-FROM php:8.5.13-fpm-alpine
+FROM php:8.6.0-fpm-alpine
 
 RUN apk add --no-cache \
     nginx \
